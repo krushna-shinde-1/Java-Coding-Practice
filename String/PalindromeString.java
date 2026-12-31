@@ -1,4 +1,4 @@
-package Array;
+
 
 class Solution {
     public boolean palindromeCheck(String s) {
